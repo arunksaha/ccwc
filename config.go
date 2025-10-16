@@ -6,7 +6,7 @@ import (
     "io"
 )
 
-//config models different input options to wc.
+// config models different input options to [Wc].
 type Config struct {
     Chars bool  // -c
     Words bool  // -w
@@ -16,7 +16,7 @@ type Config struct {
 
 const StdinName = "-"
 
-//parseArgs parse (command-line) args into c, parsing output is sent to stderr.
+// parseArgs parse (command-line) args into cfg, parsing output is sent to stderr.
 func ParseArgs(cfg *Config, args []string, stderr io.Writer) error {
     fs := flag.NewFlagSet("wc", flag.ContinueOnError)
     fs.SetOutput(stderr)
@@ -35,7 +35,7 @@ func ParseArgs(cfg *Config, args []string, stderr io.Writer) error {
         return err
     }
 
-    // Positional Argument for filename.
+    // Positional argument for filename.
     if fs.NArg() == 0 {
         cfg.File = StdinName
     } else if fs.NArg() == 1 {

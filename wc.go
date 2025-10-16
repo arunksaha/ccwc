@@ -16,17 +16,17 @@ type WcResult struct {
     Lines int
 }
 
-//isNewline returns true if the byte b is a new line.
+// isNewline returns true if the byte b is a new line.
 func isNewline(b byte) bool {
     return b == '\n'
 }
 
-//isNewline returns true if the byte b is white space.
+// isWhitespace returns true if the byte b is white space.
 func isWhitespace(b byte) bool {
     return b == ' ' || b == '\t'
 }
 
-//getInputReader decides whether to read from standard input or a named file.
+// getInputReader decides whether to read from standard input or a named file.
 // It returns the io.Reader and a cleanup function to be called later via defer.
 func getInputReader(filename string, w io.Writer) (io.Reader, func(), error) {
     if filename == StdinName {
@@ -42,7 +42,7 @@ func getInputReader(filename string, w io.Writer) (io.Reader, func(), error) {
     return f, func() { f.Close() }, nil
 }
 
-//Wc reads the contents of filename and writes the result to w.
+// Wc reads the contents of filename and writes the result to w.
 func Wc(cfg Config, w io.Writer) {
     f, cleanupFunc, _ := getInputReader(cfg.File, w)
     defer cleanupFunc()
@@ -101,7 +101,7 @@ func countAll(r io.Reader) (result WcResult, err error) {
     return
 }
 
-//writeResult writes the 'result' for 'filename' in the output file 'w'.
+// writeResult writes the 'result' for 'filename' in the output file 'w'.
 func writeResult(w io.Writer, result WcResult, cfg Config) {
 
     var sb strings.Builder

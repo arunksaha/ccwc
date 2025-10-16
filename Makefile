@@ -51,4 +51,8 @@ clean:
 	rm -rf $(OUTPUT_DIR)
 	@echo "Clean complete."
 
-.PHONY: all build test test-coverage test-coverage-view doc clean
+install:
+	go install golang.org/x/tools/cmd/godoc@latest
+	
+
+.PHONY: all build test test-coverage test-coverage-view doc clean install

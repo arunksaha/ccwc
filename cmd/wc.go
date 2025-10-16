@@ -3,7 +3,7 @@ package main
 import (
     "fmt"
     "os"
-    "github.com/arunksaha/coding-challenges/wc"
+    "github.com/arunksaha/ccwc"
 )
 
 func main() {

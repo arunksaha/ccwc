@@ -1,4 +1,4 @@
-A toy version of wc
+# A toy version of wc
 
 This is a toy version of the classic Unix tool wc. 
 
@@ -123,3 +123,10 @@ Opening coverage report in browser...
 go tool cover -html=coverage.out -o coverage.html
 Report saved to coverage.html. Please open this file in your browser to view the coverage.
 ```
+
+## Documentation
+
+```
+$ make doc
+```
+See http://localhost:6060/pkg/github.com/arunksaha/ccwc/
