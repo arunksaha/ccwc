@@ -95,8 +95,8 @@ go test -v ./...
 === RUN   TestWriteResult
 --- PASS: TestWriteResult (0.00s)
 PASS
-ok  	github.com/arunksaha/coding-challenges/wc	(cached)
-?   	github.com/arunksaha/coding-challenges/wc/cmd	[no test files]
+ok  	github.com/arunksaha/ccwc	(cached)
+?   	github.com/arunksaha/ccwc/cmd	[no test files]
 
 ```
 
